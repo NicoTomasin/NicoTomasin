@@ -58,7 +58,7 @@ export const GET: APIRoute = async () => {
     '',
     '## Contacto',
     '',
-    `- Email: ${contact.email} (ideas, colaboraciones y proyectos; para equipos o empresas, vía Pipi Labs)`,
+    `- Email: ${contact.email} (ideas, colaboraciones y proyectos; para equipos o empresas, vía Pipi Labs: ${contact.pipiLabs})`,
     ...footer.socials.filter((s) => s.url.startsWith('http')).map((s) => `- ${s.name}: ${s.url}`),
     `- RSS: ${SITE}/blog/rss.xml`,
     '',
